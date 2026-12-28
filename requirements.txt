@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+pymongo
+python-dotenv
+openpyxl
+requests
+beautifulsoup4
+ddgs
+streamlit-plotly-events
